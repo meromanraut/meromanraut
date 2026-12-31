@@ -1,37 +1,48 @@
 <a href="https://romanraut.com.np/">
-  <img src="./filmstrip.svg" width="100%" alt="Roman Raut, backend developer based in Kathmandu, Nepal. Visit my portfolio.">
+  <img src="./filmstrip.svg" width="100%" alt="Roman Raut — Backend Developer based in Kathmandu, Nepal. NestJS, TypeScript and PostgreSQL.">
 </a>
 
-<p align="center">
-  <a href="https://romanraut.com.np/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/meromanraut/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://www.youtube.com/@GYAN_WALLA">GyanWalla</a>
-</p>
+I'm a backend developer and B.Sc. CSIT student at Vedas College, Tribhuvan University. I build REST APIs, design relational databases and work on authentication, authorization and application workflows.
 
-## About me
+[Portfolio](https://romanraut.com.np/) · [LinkedIn](https://www.linkedin.com/in/meromanraut/) · [GyanWalla](https://www.youtube.com/@GYAN_WALLA)
 
-I’m Roman, a backend developer studying B.Sc. CSIT at Vedas College. I build REST APIs with **NestJS**, **TypeScript** and **PostgreSQL**. I also make [videos for CSIT students](https://www.youtube.com/@GYAN_WALLA) and contribute to Hamro CSIT.
+## Professional experience
+
+**Backend Developer Intern · Nepfinity Technologies**  
+*July – November 2026*
+
+- [Setu Pharma](https://setupharma.com/) — Developed REST API endpoints for a pharmacy management system, integrated Swagger, and tested and debugged backend workflows.
+- [Setu Jewellers ERP](https://setujewellerserp.com/) — Tested backend workflows and resolved issues with the development team.
 
 ## Selected projects
 
-**InstituteOS** · Learning project  
-I’m building an institute management system to practice connecting a NestJS API to a Next.js frontend.
+### InstituteOS
 
-**Student Management System** · [TypeScript CLI](https://github.com/meromanraut/Student_management_system) · [PostgreSQL scripts](https://github.com/meromanraut/Student_Mang_sys_postgres-/tree/main/sql)  
-I built a terminal app to search student records, filter results by course and summarize marks. The SQL scripts show how I used joins and grouped queries to analyze results.
+**Learning project · In development**  
+`NestJS` `Next.js` `PostgreSQL` `TypeORM` `Docker`
 
-**Personal portfolio** · [Live site](https://romanraut.com.np/) · [Source code](https://github.com/meromanraut/Portfolio-)  
-I built the interactive version of the filmstrip above with React and CSS. Scroll through the site to see the portrait move from the reel into the About section.
+A local-development institute management system for student records, courses, enrollments, attendance and fee tracking.
 
-## Experience
+- Role-based access and session revocation.
+- Attendance ownership checks and course-specific fee balances.
+- Regression tests for attendance permissions and course balances, a smoke-test script, Swagger documentation and Docker-based database setup.
 
-**Backend Developer Intern · Nepfinity Technologies**
+### Other projects
 
-- [Setu Pharma](https://setupharma.com/) — I built API endpoints, integrated Swagger and worked with the team to test and fix backend issues.
-- [Setu Jewellers ERP](https://setujewellerserp.com/) — I tested backend workflows and fixed bugs in the software jewellery shops use to manage stock, orders and repairs.
+| Project | Engineering focus |
+| --- | --- |
+| Clinical Management System | Developed patient-record APIs and contributed to authentication and payment integration in a team project using Express, TypeORM and PostgreSQL. |
+| Student Management System · [TypeScript CLI](https://github.com/meromanraut/Student_management_system) · [PostgreSQL scripts](https://github.com/meromanraut/Student_Mang_sys_postgres-) | Record management, input validation, database queries, joins and aggregate reporting. |
+| Personal Portfolio · [Live site](https://romanraut.com.np/) · [Source](https://github.com/meromanraut/Portfolio-) | Responsive React interface, interactive filmstrip and scroll animations, plus a contact API with input validation and rate limiting. |
 
-## Toolbox
+## Technical skills
 
-**Backend** · TypeScript, Node.js, NestJS, Express  
-**Data** · PostgreSQL, SQL, TypeORM  
-**Tools** · Docker, Git, Postman, Swagger
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Backend | Node.js, NestJS, Express.js, REST APIs, JWT |
+| Data | PostgreSQL, TypeORM |
+| Frontend | React, Next.js |
+| Tools | Git, GitHub, Docker, Swagger, Postman |
+
+I also create educational videos for CSIT students through GyanWalla and Hamro CSIT.
